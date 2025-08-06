@@ -1,0 +1,11 @@
+Generate a valid package.json for a Node.js project.
+
+Project description:
+{{description}}
+
+Include appropriate:
+- name
+- version
+- scripts
+- dependencies
+- author
