@@ -3,7 +3,7 @@ import "dotenv/config";
 import fs from "fs";
 
 const MODEL = "text-embedding-3-small";
-const OUTPUT_JSON  = "embeddings.json";
+const OUTPUT_JSON = "embeddings.json";
 const sentences = [
   "The sky is clear today.",
   "It's a sunny day without clouds.",
@@ -35,7 +35,10 @@ const out = {
 
 fs.writeFileSync(OUTPUT_JSON, JSON.stringify(out, null, 2), "utf8");
 
-console.log(` Saved ${records.length} embeddings to ${OUTPUT_JSON}`);
-console.log(` Time: ${duration}s`);
-console.log(` Tokens: ${resp.usage?.total_tokens ?? "N/A"}`);
-console.log(` First embedding (first 5 vals):`, records[0].embedding.slice(0, 5));
+console.log(`Saved ${records.length} embeddings to ${OUTPUT_JSON}`);
+console.log(`Time: ${duration}s`);
+console.log(`Tokens: ${resp.usage?.total_tokens ?? "N/A"}`);
+console.log(
+  `First embedding (first 5 vals):`,
+  records[0].embedding.slice(0, 5)
+);
