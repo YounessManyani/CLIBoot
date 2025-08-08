@@ -35,7 +35,7 @@ const out = {
 
 fs.writeFileSync(OUTPUT_JSON, JSON.stringify(out, null, 2), "utf8");
 
-console.log(`✅ Saved ${records.length} embeddings to ${OUTPUT_JSON}`);
-console.log(`⏱️  Time: ${duration}s`);
-console.log(`🔢 Tokens: ${resp.usage?.total_tokens ?? "N/A"}`);
-console.log(`🔍 First embedding (first 5 vals):`, records[0].embedding.slice(0, 5));
+console.log(` Saved ${records.length} embeddings to ${OUTPUT_JSON}`);
+console.log(` Time: ${duration}s`);
+console.log(` Tokens: ${resp.usage?.total_tokens ?? "N/A"}`);
+console.log(` First embedding (first 5 vals):`, records[0].embedding.slice(0, 5));
